@@ -1,0 +1,436 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group 3 | IT 112</title>
+    <link rel="stylesheet" href="group.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>GROUP 3</h1>
+        <p>IT 112 - Computer Programming 1</p>
+        <p>USTP Oroquieta Campus</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#members">MEMBERS</a>
+        <a href="#about">ABOUT</a>
+    </nav>
+
+    <main>
+
+        <!-- HOME SECTION -->
+        <section id="home" class="card intro">
+            <h2>Welcome to Group 3!</h2>
+
+            <p>
+                Welcome to our official group website.
+                This website serves as the main access point
+                to the individual profile websites of our
+                group members.
+            </p>
+
+            <p>
+                Explore our members' profiles and learn about
+                their programming activities and projects.
+            </p>
+        </section>
+
+        <!-- MEMBERS SECTION -->
+        <section id="members" class="card">
+
+            <h2>Our Group Members</h2>
+
+            <p class="subtitle">
+                Click View Profile to visit each member's
+                individual website.
+            </p>
+
+            <div class="members">
+
+                <!-- MEMBER 1 -->
+                <div class="member">
+                    <div class="member-icon">
+                        <img src="https://i.pinimg.com/736x/5b/3f/84/5b3f84cbdf12e312b2dc082728e90764.jpg" alt="Ahn Keonho">
+                    </div>
+                    <h3>AHN KEONHO</h3>
+                    <p>BS Information Technology</p>
+                    <a href="keonho.html">View Profile</a>
+                </div>
+
+                <!-- MEMBER 2 -->
+                <div class="member">
+                    <div class="member-icon">
+                        <img src="https://i.pinimg.com/736x/cf/0c/a7/cf0ca7c7b0f69713dbd6328339d61f89.jpg" alt="Kim Juhoon">
+                    </div>
+                    <h3>KIM JUHOON</h3>
+                    <p>BS Information Technology</p>
+                    <a href="juhoon.html">View Profile</a>
+                </div>
+
+                <!-- MEMBER 3 -->
+                <div class="member">
+                    <div class="member-icon">
+                        <img src="https://i.pinimg.com/736x/c9/93/af/c993af710f3ecb489c063e5a5b6fa3a3.jpg" alt="Eom Seonghyeon">
+                    </div>
+                    <h3>EOM SEONGHYEON</h3>
+                    <p>BS Information Technology</p>
+                    <a href="seonghyeon.html">View Profile</a>
+                </div>
+
+                <!-- MEMBER 4 -->
+                <div class="member">
+                    <div class="member-icon">
+                        <img src="https://i.pinimg.com/736x/88/d1/bc/88d1bc0f8ea7cd67ecca16eadbb85585.jpg" alt="Martin Edwards">
+                    </div>
+                    <h3>MARTIN EDWARDS</h3>
+                    <p>BS Information Technology</p>
+                    <a href="martin.html">View Profile</a>
+                </div>
+
+                <!-- MEMBER 5 -->
+                <div class="member">
+                    <div class="member-icon">
+                        <img src="https://i.pinimg.com/736x/47/b4/28/47b4280cbaa45a882fb9270d45b54b3d.jpg" alt="Chao Yufan">
+                    </div>
+                    <h3>CHAO YUFAN</h3>
+                    <p>BS Information Technology</p>
+                    <a href="yufan.html">View Profile</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="card">
+            <h2>About Our Group</h2>
+
+            <p>
+                We are Group 3, first-year Bachelor of Science
+                in Information Technology students from USTP
+                Oroquieta Campus.
+            </p>
+
+            <p>
+                This website is part of our IT 112 - Computer
+                Programming 1 activity. It provides a central
+                location where visitors can access the individual
+                profile websites of our members.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>GROUP 3</h3>
+        <p>IT 112 - Computer Programming 1</p>
+        <p>USTP Oroquieta Campus</p>
+
+        <p class="copyright">
+            © 2026 Group 3. All Rights Reserved.
+        </p>
+    </footer>
+
+    
+<style>
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #071521;
+    color: #eaf6ff;
+    line-height: 1.7;
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #071521, #123b50, #071521);
+    border-bottom: 2px solid #00eaff;
+    box-shadow: 0 0 20px #00d9ff;
+}
+
+header h1 {
+    font-size: 40px;
+    color: #00eaff;
+    letter-spacing: 4px;
+    text-shadow: 0 0 10px #00d9ff,
+                 0 0 20px #00d9ff,
+                 0 0 40px #008cff;
+}
+
+header p {
+    color: #c5eaff;
+    font-size: 15px;
+}
+
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 18px;
+    background: #0b1e2c;
+    border-bottom: 1px solid #087eaa;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: #00eaff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+    text-shadow: 0 0 10px #00eaff,
+                 0 0 20px #00eaff;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.card {
+    background: #102638;
+    padding: 35px;
+    margin-bottom: 30px;
+    border-radius: 15px;
+    border: 1px solid #17617e;
+    box-shadow: 0 0 12px rgba(0, 217, 255, 0.15);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 0 20px rgba(0, 217, 255, 0.35);
+}
+
+.card h2 {
+    color: #00eaff;
+    margin-bottom: 18px;
+    border-bottom: 2px solid #087eaa;
+    padding-bottom: 10px;
+    text-shadow: 0 0 8px #00aaff;
+}
+
+.card p {
+    color: #d4e9f5;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+
+.intro {
+    text-align: center;
+    padding: 45px 30px;
+}
+
+.intro h2 {
+    border: none;
+    font-size: 28px;
+}
+
+
+.members {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    justify-items: center;
+    margin-top: 30px;
+}
+
+
+.member {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: #0b1e2c;
+    border: 2px solid #00eaff;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    padding: 15px;
+    box-shadow: 0 0 12px #087eaa,
+                0 0 20px rgba(0, 217, 255, 0.3);
+
+    transition: 0.3s ease;
+}
+
+.member:hover {
+    transform: translateY(-8px) scale(1.05);
+    border-color: white;
+    box-shadow: 0 0 20px #00eaff,
+                0 0 35px #008cff,
+                0 0 50px rgba(0, 217, 255, 0.3);
+}
+
+
+.member-icon img {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #00eaff;
+    box-shadow: 0 0 12px #00d9ff,
+                0 0 20px #008cff;
+    margin-bottom: 5px;
+    transition: 0.3s ease;
+}
+
+.member:hover .member-icon img {
+    box-shadow: 0 0 20px #00eaff,
+                0 0 30px #008cff;
+}
+
+
+.member h3,
+.member h4 {
+    color: #00eaff;
+    font-size: 13px;
+    margin: 3px 0;
+    text-shadow: 0 0 8px #00bfff;
+}
+
+
+.member p {
+    color: #d4e9f5;
+    font-size: 10px;
+    margin: 2px 0;
+}
+
+
+.member a {
+    display: inline-block;
+    background: #087eaa;
+    color: white;
+    padding: 7px 14px;
+    border: 1px solid #00eaff;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: bold;
+    margin-top: 5px;
+    transition: 0.3s ease;
+}
+
+.member a:hover {
+    background: #00eaff;
+    color: #071521;
+    box-shadow: 0 0 12px #00eaff,
+                0 0 20px #008cff;
+}
+
+
+#about p {
+    text-align: justify;
+}
+
+
+footer {
+    text-align: center;
+    padding: 35px 20px;
+    background: #071521;
+    border-top: 2px solid #00d9ff;
+    box-shadow: 0 0 15px rgba(0, 217, 255, 0.3);
+}
+
+footer h3 {
+    color: #00eaff;
+    text-shadow: 0 0 10px #00d9ff;
+    margin-bottom: 8px;
+}
+
+footer p {
+    color: #b8d8e8;
+}
+
+.copyright {
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav {
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    .card {
+        padding: 22px;
+    }
+
+    .members {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .member {
+        width: 155px;
+        height: 155px;
+        padding: 8px;
+    }
+
+    .member-icon img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .member h3,
+    .member h4 {
+        font-size: 10px;
+    }
+
+    .member p {
+        font-size: 9px;
+    }
+
+    .member a {
+        font-size: 9px;
+        padding: 5px 9px;
+    }
+}
+</style>
+
+
+</body>
+</html>

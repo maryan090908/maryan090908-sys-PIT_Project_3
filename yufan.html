@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> CHAO YUFAN | IT 112</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>MY PERSONAL PROFILE</h1>
+    <p>IT 112 - Computer Programming 1</p>
+</header>
+
+<nav>
+    <a href="#profile">My Profile</a>
+    <a href="#problem">Situation Problem</a>
+    <a href="#code">C Source Code</a>
+    <a href="#output">Program Output</a>
+</nav>
+
+<div class="back-home">
+    <a href="index.html">← BACK TO GROUP 3 WEBSITE</a>
+</div>
+
+<main>
+
+    <!-- STUDENT PROFILE -->
+    <section id="profile" class="card">
+        <h2>Student Profile</h2>
+
+         <div class="member-icon">
+    <img src="https://i.pinimg.com/736x/47/b4/28/47b4280cbaa45a882fb9270d45b54b3d.jpg" alt="Chao Yufan">
+</div>
+        <h3> Chao Yufan </h3>
+
+        <p><strong>Student ID:</strong>2026306784</p>
+        <p><strong>Course:</strong> BS Information Technology</p>
+        <p><strong>Year Level:</strong> First Year</p>
+        <p><strong>Section:</strong> 1B </p>
+        <p><strong>Campus:</strong> USTP Oroquieta</p>
+
+        <p class="description">
+            Hello! I am Chao Yufan, a first-year
+            BS Information Technology student. This website
+            contains my student profile, assigned programming
+            problem, C source code, and actual program output
+            for IT 112.
+        </p>
+    </section>
+
+    <!-- ASSIGNED PROBLEM -->
+    <section id="problem" class="card">
+        <h2>Assigned Situation Problem</h2>
+
+        <h3>Water Consumption Analyzer</h3>
+
+        <p>
+            A water utility company records the consumption
+            of 10 households. Create a program that analyzes
+            the consumption and counts how many households
+            consumed 20 cubic meters or above.
+        </p>
+
+        <h3>Program Objectives</h3>
+
+        <ul>
+            <li>Input the consumption of 10 households.</li>
+            <li>Calculate the total consumption.</li>
+            <li>Calculate the average consumption.</li>
+            <li>Determine the highest consumption.</li>
+            <li>Determine the lowest consumption.</li>
+            <li>Count households consuming 20 cubic meters or above.</li>
+        </ul>
+    </section>
+
+    <!-- SOURCE CODE -->
+    <section id="code" class="card">
+        <h2>C Source Code</h2>
+
+        <p>
+            This program uses arrays, loops, variables,
+            conditional statements, and mathematical operations
+            to analyze household water consumption.
+        </p>
+
+<pre><code>#include &lt;stdio.h&gt;
+
+int main() {
+    float consumption[10];
+    float total = 0, average;
+    float highest, lowest;
+    int count = 0;
+
+    for (int i = 0; i &lt; 10; i++) {
+        printf("Enter water consumption of Household %d: ", i + 1);
+        scanf("%f", &amp;consumption[i]);
+
+        total = total + consumption[i];
+
+        if (consumption[i] &gt;= 20) {
+            count++;
+        }
+    }
+
+    
+    highest = consumption[0];
+    lowest = consumption[0];
+
+    
+    for (int i = 1; i &lt; 10; i++) {
+        if (consumption[i] &gt; highest) {
+            highest = consumption[i];
+        }
+
+        if (consumption[i] &lt; lowest) {
+            lowest = consumption[i];
+        }
+    }
+
+   
+    average = total / 10;
+
+    
+    printf("\\n===== WATER CONSUMPTION REPORT =====\\n");
+
+    for (int i = 0; i &lt; 10; i++) {
+        printf("Household %d: %.2f cubic meters\\n",
+               i + 1, consumption[i]);
+    }
+
+    printf("\\nTotal Consumption: %.2f cubic meters\\n", total);
+    printf("Average Consumption: %.2f cubic meters\\n", average);
+    printf("Highest Consumption: %.2f cubic meters\\n", highest);
+    printf("Lowest Consumption: %.2f cubic meters\\n", lowest);
+    printf("Households consuming 20 or above: %d\\n", count);
+
+    return 0;
+}</code></pre>
+
+    </section>
+
+    <!-- PROGRAM OUTPUT -->
+    <section id="output" class="card">
+        <h2>Program Output</h2>
+
+        <p>
+            Below is the screenshot of my actual C program
+            execution.
+        </p>
+
+        <img src="output.png"
+             alt="Actual Water Consumption Program Output"
+             class="output-img">
+
+        <p class="note">
+            Actual program output screenshot.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <h3> CHAO YUFAN </h3>
+    <p>BS Information Technology | IT 112</p>
+    <p>Individual Programming and Profile Website</p>
+    <p>USTP Oroquieta Campus</p>
+</footer>
+
+
+<style>
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #071521;
+    color: #eaf6ff;
+    line-height: 1.7;
+}
+
+
+header {
+    background: linear-gradient(135deg, #071521, #123b50, #071521);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 2px solid #00d9ff;
+    box-shadow: 0 0 20px #00d9ff;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #00eaff;
+    text-shadow: 0 0 10px #00d9ff,
+                 0 0 25px #008cff;
+}
+
+
+nav {
+    background: #0b1e2c;
+    text-align: center;
+    padding: 17px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #087eaa;
+}
+
+nav a {
+    color: #00eaff;
+    text-decoration: none;
+    margin: 10px 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+    text-shadow: 0 0 10px #00eaff,
+                 0 0 20px #00eaff;
+}
+
+
+main {
+    width: 90%;
+    max-width: 950px;
+    margin: 35px auto;
+}
+
+.card {
+    background: #102638;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    border: 1px solid #17617e;
+    box-shadow: 0 0 12px rgba(0, 217, 255, 0.15);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 0 15px rgba(0, 217, 255, 0.4),
+                0 0 25px rgba(0, 140, 255, 0.2);
+}
+
+.card h2 {
+    color: #00eaff;
+    border-bottom: 2px solid #087eaa;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 8px #00aaff;
+}
+
+.card h3 {
+    color: #55dfff;
+    margin: 15px 0;
+}
+
+.card p,
+.card li {
+    color: #d4e9f5;
+    margin-bottom: 12px;
+}
+
+.card ul {
+    padding-left: 25px;
+}
+
+
+#profile {
+    text-align: center;
+}
+
+#profile img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+    border: 3px solid #00eaff;
+    box-shadow: 0 0 12px #00d9ff,
+                0 0 25px #008cff;
+    transition: 0.3s;
+}
+
+#profile img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #00eaff,
+                0 0 40px #008cff;
+}
+
+#profile h3 {
+    color: #00eaff;
+    text-shadow: 0 0 8px #00bfff;
+}
+
+.description {
+    margin-top: 20px;
+}
+
+
+pre {
+    background: #06121d;
+    color: #b9efff;
+    padding: 20px;
+    border-radius: 10px;
+    overflow-x: auto;
+    font-size: 13px;
+    margin-top: 20px;
+    border: 1px solid #087eaa;
+    box-shadow: 0 0 12px rgba(0, 217, 255, 0.2);
+}
+
+
+.output-img {
+    width: 100%;
+    max-width: 750px;
+    display: block;
+    margin: 20px auto;
+    border: 2px solid #00eaff;
+    border-radius: 10px;
+    box-shadow: 0 0 12px #087eaa,
+                0 0 22px rgba(0, 217, 255, 0.3);
+    transition: 0.3s;
+}
+
+.output-img:hover {
+    box-shadow: 0 0 20px #00eaff,
+                0 0 35px #008cff;
+}
+
+.note {
+    text-align: center;
+    color: #9bc8dc;
+    font-size: 13px;
+}
+
+
+footer {
+    background: #071521;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 2px solid #00d9ff;
+    box-shadow: 0 0 15px rgba(0, 217, 255, 0.3);
+}
+
+footer h3 {
+    color: #00eaff;
+    text-shadow: 0 0 10px #00d9ff;
+}
+
+footer p {
+    color: #b8d8e8;
+}
+
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    main {
+        width: 94%;
+    }
+}
+
+.back-home {
+    text-align: center;
+    margin: 25px auto;
+}
+
+.back-home a {
+    display: inline-block;
+    background: #087eaa;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border: 1px solid #00eaff;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s ease;
+    box-shadow: 0 0 10px #087eaa;
+}
+
+.back-home a:hover {
+    background: #00bfff;
+    color: #071521;
+    box-shadow: 0 0 15px #00eaff,
+                0 0 30px #008cff;
+    transform: translateY(-3px);
+}
+
+
+
+</style>
+
+
+</body>
+</html>
